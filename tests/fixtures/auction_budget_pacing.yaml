@@ -1,0 +1,16 @@
+# Fixture: budget / pacing (one bidder with limited budget)
+slots:
+  - slot_id: s1
+    reserve: 0
+  - slot_id: s2
+    reserve: 0
+bidders:
+  - bidder_id: b1
+    bid: 10
+  - bidder_id: b2
+    bid: 5
+budget_state:
+  b1: 3
+  b2: 100
+global_reserve: 0
+second_price: true

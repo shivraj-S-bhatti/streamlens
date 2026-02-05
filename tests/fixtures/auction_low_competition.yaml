@@ -1,0 +1,13 @@
+# Deterministic fixture: low competition traffic mix
+slots:
+  - slot_id: s1
+    reserve: 0
+  - slot_id: s2
+    reserve: 0
+bidders:
+  - bidder_id: b1
+    bid: 2
+  - bidder_id: b2
+    bid: 1
+global_reserve: 0
+second_price: true

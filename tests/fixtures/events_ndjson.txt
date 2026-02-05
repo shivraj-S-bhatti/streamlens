@@ -1,0 +1,6 @@
+{"type":"session","session_id":"sess1","user_id":"u1","start_ts":1000}
+{"type":"impression","impression_id":"imp1","session_id":"sess1","item_id":"item_a","slot":0,"rank_position":0,"ts":1001}
+{"type":"impression","impression_id":"imp2","session_id":"sess1","item_id":"item_b","slot":1,"rank_position":1,"ts":1002}
+{"type":"click","click_id":"clk1","impression_id":"imp1","session_id":"sess1","ts":1003}
+{"type":"session","session_id":"sess2","user_id":"u2","start_ts":2000}
+{"type":"impression","impression_id":"imp3","session_id":"sess2","item_id":"item_a","slot":0,"rank_position":0,"ts":2001}
